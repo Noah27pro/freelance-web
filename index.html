@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FREELANCE WEB - Diseño Web que Convierte</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#1a1c1c",
+                    "outline-variant": "#c2c6d8",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "on-surface": "#1a1c1c",
+                    "surface-container-low": "#f3f3f3",
+                    "background": "#f9f9f9",
+                    "on-primary-fixed-variant": "#003fa4",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#f9f9f9",
+                    "error": "#ba1a1a",
+                    "secondary": "#5f5e5e",
+                    "error-container": "#ffdad6",
+                    "secondary-container": "#e2dfde",
+                    "tertiary-fixed": "#ffdbd0",
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#424656",
+                    "secondary-fixed": "#e5e2e1",
+                    "on-primary-fixed": "#001849",
+                    "tertiary-fixed-dim": "#ffb59d",
+                    "surface-tint": "#0054d6",
+                    "on-tertiary-fixed": "#390c00",
+                    "outline": "#727687",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#eeeeee",
+                    "inverse-primary": "#b3c5ff",
+                    "primary": "#0050cb",
+                    "surface-variant": "#e2e2e2",
+                    "on-tertiary-fixed-variant": "#832600",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#e2e2e2",
+                    "surface-container-high": "#e8e8e8",
+                    "tertiary-container": "#cc4204",
+                    "tertiary": "#a33200",
+                    "inverse-surface": "#2f3131",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#636262",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "on-primary-container": "#f8f7ff",
+                    "surface-dim": "#dadada",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "on-tertiary-container": "#fff6f4",
+                    "on-secondary-fixed-variant": "#474746",
+                    "primary-fixed": "#dae1ff",
+                    "primary-fixed-dim": "#b3c5ff",
+                    "primary-container": "#0066ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "stack-md": "24px",
+                    "stack-xl": "160px",
+                    "margin-desktop": "64px",
+                    "stack-sm": "8px",
+                    "stack-lg": "80px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "display-lg-mobile": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["20px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body { background-color: #F5F5F5; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0; }
+        .glass-nav { background: rgba(249, 249, 249, 0.8); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+        
+        /* Smooth reveal animations */
+        .reveal-up { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal-up.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="font-sans text-on-background bg-background antialiased selection:bg-primary-container selection:text-white">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 glass-nav border-b border-outline-variant/30 transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="font-headline-sm text-headline-sm font-bold tracking-tighter text-on-surface" href="#">FREELANCE WEB</a>
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#proceso">Proceso</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</nav>
+<a class="hidden md:inline-flex bg-primary-container text-white px-6 py-3 rounded hover:opacity-90 transition-opacity font-body-md text-body-md font-semibold min-h-[48px] items-center" href="https://wa.me/34681876885">
+                Pide tu web
+            </a>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menú" class="md:hidden p-2 text-on-surface" id="mobile-menu-btn">
+<span class="material-symbols-outlined text-[32px]" id="mobile-menu-icon">menu</span>
+</button>
+</div>
+<nav class="hidden md:hidden flex-col gap-1 px-margin-mobile pb-4 bg-background border-t border-outline-variant/30" id="mobile-menu">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors py-3 min-h-[48px] flex items-center" href="#servicios">Servicios</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors py-3 min-h-[48px] flex items-center" href="#proceso">Proceso</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors py-3 min-h-[48px] flex items-center" href="#contacto">Contacto</a>
+<a class="bg-primary-container text-white px-6 py-3 rounded hover:opacity-90 transition-opacity font-body-md text-body-md font-semibold min-h-[48px] flex items-center justify-center mt-2" href="https://wa.me/34681876885">
+                Pide tu web
+            </a>
+</nav>
+</header>
+<!-- Hero Section -->
+<section class="pt-[160px] pb-stack-xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto relative overflow-hidden">
+<div class="absolute top-0 right-0 -z-10 w-2/3 h-full opacity-10 bg-gradient-to-bl from-primary-container to-transparent rounded-bl-full pointer-events-none"></div>
+<div class="max-w-4xl reveal-up">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-background mb-stack-md">
+                Tu web no es un gasto, es tu mejor comercial. <span class="text-primary-container">Webs que convierten visitas en clientes.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg max-w-2xl">
+                Diseño minimalista, ultra-rápido y optimizado para vender. Sin complicaciones.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-primary-container text-white px-8 py-4 rounded hover:opacity-90 transition-opacity font-body-md text-body-md font-semibold flex items-center justify-center min-h-[48px]" href="https://wa.me/34681876885">
+                    Empezar proyecto
+                </a>
+</div>
+</div>
+</section>
+<!-- Servicios Section -->
+<section class="py-stack-xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="servicios">
+<div class="reveal-up mb-stack-lg max-w-2xl">
+<span class="font-label-caps text-label-caps text-primary-container uppercase">Servicios</span>
+<h2 class="font-headline-md text-headline-md text-on-background mt-stack-sm">Todo lo que necesitas para vender online</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="reveal-up bg-surface-container-lowest border border-outline-variant/40 rounded-lg p-8">
+<span class="material-symbols-outlined text-primary-container text-[32px] mb-stack-sm">design_services</span>
+<h3 class="font-headline-sm text-headline-sm text-on-background mb-2">Diseño Web</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Webs a medida, minimalistas y enfocadas en conversión.</p>
+</div>
+<div class="reveal-up bg-surface-container-lowest border border-outline-variant/40 rounded-lg p-8">
+<span class="material-symbols-outlined text-primary-container text-[32px] mb-stack-sm">shopping_cart</span>
+<h3 class="font-headline-sm text-headline-sm text-on-background mb-2">Tienda Online</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">E-commerce simple de gestionar, listo para vender desde el día uno.</p>
+</div>
+<div class="reveal-up bg-surface-container-lowest border border-outline-variant/40 rounded-lg p-8">
+<span class="material-symbols-outlined text-primary-container text-[32px] mb-stack-sm">speed</span>
+<h3 class="font-headline-sm text-headline-sm text-on-background mb-2">SEO &amp; Rendimiento</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Carga ultra-rápida y optimización para aparecer en Google.</p>
+</div>
+<div class="reveal-up bg-surface-container-lowest border border-outline-variant/40 rounded-lg p-8">
+<span class="material-symbols-outlined text-primary-container text-[32px] mb-stack-sm">build</span>
+<h3 class="font-headline-sm text-headline-sm text-on-background mb-2">Mantenimiento</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Soporte continuo, cambios y mejoras sin complicaciones.</p>
+</div>
+</div>
+</section>
+<!-- Proceso Section -->
+<section class="py-stack-xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto bg-surface-container-low rounded-lg" id="proceso">
+<div class="reveal-up mb-stack-lg max-w-2xl">
+<span class="font-label-caps text-label-caps text-primary-container uppercase">Proceso</span>
+<h2 class="font-headline-md text-headline-md text-on-background mt-stack-sm">Cómo trabajamos, paso a paso</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="reveal-up">
+<span class="font-headline-md text-headline-md text-primary-container">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-background mt-2 mb-2">Consulta inicial</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Hablamos por WhatsApp o email sobre tu negocio y objetivos.</p>
+</div>
+<div class="reveal-up">
+<span class="font-headline-md text-headline-md text-primary-container">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-background mt-2 mb-2">Diseño</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Creamos una propuesta visual alineada con tu marca.</p>
+</div>
+<div class="reveal-up">
+<span class="font-headline-md text-headline-md text-primary-container">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-background mt-2 mb-2">Desarrollo</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Construimos tu web rápida, responsive y lista para vender.</p>
+</div>
+<div class="reveal-up">
+<span class="font-headline-md text-headline-md text-primary-container">04</span>
+<h3 class="font-headline-sm text-headline-sm text-on-background mt-2 mb-2">Lanzamiento</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Publicamos tu web y te acompañamos con soporte continuo.</p>
+</div>
+</div>
+</section>
+<!-- Contacto Section -->
+<section class="py-stack-xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="contacto">
+<div class="reveal-up bg-inverse-surface rounded-lg p-10 md:p-16 flex flex-col items-center text-center">
+<span class="font-label-caps text-label-caps text-inverse-primary uppercase">Contacto</span>
+<h2 class="font-headline-md text-headline-md text-inverse-on-surface mt-stack-sm mb-stack-md max-w-2xl">¿Hablamos de tu proyecto?</h2>
+<p class="font-body-lg text-body-lg text-inverse-on-surface/80 mb-stack-lg max-w-xl">Elige la forma más cómoda para ti. Respondo en menos de 24h.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-[#25D366] text-white px-8 py-4 rounded hover:opacity-90 transition-opacity font-body-md text-body-md font-semibold flex items-center justify-center gap-2 min-h-[48px]" href="https://wa.me/34681876885">
+<span class="material-symbols-outlined">chat</span>
+                    WhatsApp
+                </a>
+<a class="border border-inverse-on-surface text-inverse-on-surface px-8 py-4 rounded hover:bg-inverse-on-surface/10 transition-colors font-body-md text-body-md font-semibold flex items-center justify-center gap-2 min-h-[48px]" href="mailto:hola@freelanceweb.es">
+<span class="material-symbols-outlined">mail</span>
+                    Enviar email
+                </a>
+</div>
+</div>
+</section>
+<!-- Floating WhatsApp -->
+<a class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-[0_4px_20px_rgba(37,211,102,0.4)] hover:-translate-y-1 transition-transform flex items-center justify-center h-[56px] w-[56px]" href="https://wa.me/34681876885">
+<span class="material-symbols-outlined">chat</span>
+</a>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest py-stack-lg border-t border-surface-container-low mt-stack-xl">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop gap-gutter">
+<div class="font-headline-sm text-headline-sm font-bold text-on-surface">
+                FREELANCE WEB
+            </div>
+<div class="text-on-secondary-container font-body-md text-body-md">
+                © 2024 Freelance Web Design. Todos los derechos reservados.
+            </div>
+<div class="flex gap-gutter font-body-md text-body-md">
+<a class="text-on-secondary-container hover:text-primary transition-colors" href="privacidad.html">Privacidad</a>
+<a class="text-on-secondary-container hover:text-primary transition-colors" href="aviso-legal.html">Aviso Legal</a>
+<a class="text-on-secondary-container hover:text-primary transition-colors" href="cookies.html">Cookies</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple Intersection Observer for scroll reveal animations
+        document.addEventListener("DOMContentLoaded", function() {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.reveal-up').forEach((elem) => {
+                observer.observe(elem);
+            });
+
+            // Trigger first elements immediately
+            setTimeout(() => {
+                document.querySelectorAll('.reveal-up').forEach((elem) => {
+                    if(elem.getBoundingClientRect().top < window.innerHeight) {
+                        elem.classList.add('active');
+                    }
+                });
+            }, 100);
+
+            // Mobile menu toggle
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const menuIcon = document.getElementById('mobile-menu-icon');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            function closeMobileMenu() {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('flex');
+                menuIcon.textContent = 'menu';
+                menuBtn.setAttribute('aria-expanded', 'false');
+            }
+
+            menuBtn.addEventListener('click', function() {
+                const isOpen = !mobileMenu.classList.contains('hidden');
+                if (isOpen) {
+                    closeMobileMenu();
+                } else {
+                    mobileMenu.classList.remove('hidden');
+                    mobileMenu.classList.add('flex');
+                    menuIcon.textContent = 'close';
+                    menuBtn.setAttribute('aria-expanded', 'true');
+                }
+            });
+
+            mobileMenu.querySelectorAll('a').forEach((link) => {
+                link.addEventListener('click', closeMobileMenu);
+            });
+        });
+    </script>
+</body></html>
